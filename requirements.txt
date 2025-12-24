@@ -14,4 +14,4 @@ pip-audit==2.2.0
 httpx==0.24.1
 typing-extensions==4.8.0
 # Optional
-mypy==1.10.0
+mypy==1.19.1
