@@ -1,0 +1,13 @@
+[tool.black]
+line-length = 88
+target-version = ['py312']
+
+[tool.isort]
+profile = 'black'
+
+[tool.pylint]
+disable = ['C0114', 'C0115']
+
+[tool.pytest.ini_options]
+minversion = '7.0'
+addopts = '--strict-markers'
